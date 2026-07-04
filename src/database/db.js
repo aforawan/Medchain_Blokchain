@@ -21,7 +21,7 @@ const DB_PATH = path.join(__dirname, '../../medchain.db');
 const db = new Database(DB_PATH);
 
 // Aktifkan WAL mode untuk performa lebih baik
-db.pragma('journal_mode = WAL');
+// db.pragma('journal_mode = WAL');
 
 // Buat tabel patients jika belum ada
 db.exec(`
